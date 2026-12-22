@@ -1,7 +1,36 @@
 [
-{"id":"kids","name":"ESSAzTube Kids","icon":"icons/ESSAzTube.Kids.png","url":"https://raisingfloofz.github.io/ESSAzTube-Kids/","description":"Hand-picked childhood favorites."},
-{"id":"rebornz","name":"RebornzTube","icon":"icons/RebornzTube.Icon.png","url":"https://raisingfloofz.github.io/RebornzTube/","description":"Watch reborn doll creators."},
-{"id":"tube","name":"ESSAzTube","icon":"icons/ESSAzTube.png","url":"https://raisingfloofz.github.io/ESSAzTube/","description":"Watch ESSA creators."},
-{"id":"play","name":"PlayMode","icon":"icons/PlayMode.Icon.png","description":"Coming soon"},
-{"id":"swipe","name":"Swipez","icon":"icons/swipez.icon.png","description":"Coming soon"}
+  {
+    "id": "kids",
+    "name": "ESSAzTube Kids",
+    "icon": "icons/ESSAzTube.Kids.png",
+    "url": "https://raisingfloofz.github.io/ESSAzTube-Kids/",
+    "description": "Hand-picked childhood favorites."
+  },
+  {
+    "id": "rebornz",
+    "name": "RebornzTube",
+    "icon": "icons/RebornzTube.Icon.png",
+    "url": "https://raisingfloofz.github.io/RebornzTube/",
+    "description": "Watch reborn doll creators."
+  },
+  {
+    "id": "tube",
+    "name": "ESSAzTube",
+    "icon": "icons/ESSAzTube.png",
+    "url": "https://raisingfloofz.github.io/ESSAzTube/",
+    "description": "Watch ESSA creators."
+  },
+  {
+    "id": "play",
+    "name": "PlayMode",
+    "icon": "icons/PlayMode.Icon.png",
+    "description": "Play with your ESSAs.",
+    "url": "https://raisingfloofz.github.io/ESSAzLife-PlayMode/"
+  },
+  {
+    "id": "swipe",
+    "name": "Swipez",
+    "icon": "icons/swipez.icon.png",
+    "description": "Available for approval; launch coming soon"
+  }
 ]
